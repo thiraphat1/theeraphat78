@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> เพื่อนของฉัน</title>
+<link rel="icon" type="image/png" href="https://uploads.onecompiler.io/44ubjbatb/1783267633046/49d662bb7f9a4b09cf90aa12f5a3f9ee.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header {
+  background-color:Yellow   ;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: black;
+}
+
+
+section {
+  display: flex;
+}
+
+
+nav {
+  flex: 1;
+  background: 		Moccasin ;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color:SaddleBrown  ;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+article {
+  flex: 3;
+  background-color: LightGoldenRodYellow   ;
+  padding: 20px;
+}
+
+
+footer {
+  background-color: SaddleBrown  ;
+  padding: 10px;
+  text-align: center;
+  color: Olive ;
+}
+
+
+@media (max-width:600px) {
+  section {
+    flex-direction: column;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h2>
+<span style='font-size:60px;'>&#127822;</span>
+  เพื่อนของฉัน 
+<span style='font-size:60px;'>&#127822;</span>  
+  </h2>
+</header>
+
+<section>
+
+<nav>
+  <ul>
+    <li><a href="#" onclick="Myfriend(); return false;">วรัญญาไชยฤกษ์</a></li>
+    <li><a href="#" onclick="Myfriend1(); return false;">สุขฤทัย ชั้นน้อย</a></li>
+    <li><a href="#" onclick="Myfriend2(); return false;">สุธิดา เขจรสัตย์</a></li>
+  </ul>
+</nav>
+
+<article>
+    <h1 id="title">พลอย_วรัญญา<span style='font-size:50px;'>&#127826;</span></h1>
+
+   <img id="friendImage"
+         src="https://uploads.onecompiler.io/44ubjbatb/1783267698917/731632098_999834786296745_5483920232330153214_n.jpg"
+         alt="Friend"
+         width="300"
+         height="450">
+
+
+
+ <aside>
+            
+       <h3 id="text1">
+        วรัญญาไชยฤกษ์&#127881&#127881&#127881
+    </h3>
+
+
+    </aside>
+</article>
+
+</section>
+
+<footer>
+<h2 style="font-size:40px">
+   &#127975;
+   &#128509;
+   &#127975;</h2>
+</footer>
+
+<script>
+
+function Myfriend() {
+
+document.getElementById("title").innerHTML = "พลอย_วรัญญา<span style='font-size:50px;'>&#127826;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44ubjbatb/1783267698917/731632098_999834786296745_5483920232330153214_n.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 450;
+
+document.getElementById("text1").innerHTML =
+"วรัญญาไชยฤกษ์&#127881&#127881&#127881";
+
+
+
+}
+    
+function Myfriend1() {
+
+document.getElementById("title").innerHTML = "<span style='font-size:50px;'>&#128038;</span>นกยูง";
+
+document.getElementById("friendImage").width = 250;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44ubjbatb/1783267729276/731948280_2097626391150503_4684796672606707390_n.jpg";
+
+document.getElementById("text1").innerHTML =
+"สุขฤทัย ชั้นน้อย&#127879&#127879&#127879";
+
+
+}
+
+function Myfriend2() {
+
+document.getElementById("title").innerHTML = "<span style='font-size:50px;'>&#128042;</span>พลอย_สุธิดา<span style='font-size:50px;'>&#128042;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44ubjbatb/1783267654743/731292572_1925229081435247_713096594653333663_n.jpg";
+
+document.getElementById("friendImage").width = 250;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("text1").innerHTML =
+"สุธิดา เขจรสัตย์&#128046&#128046&#128046";
+
+}
+</script>
+
+</body>
+</html>
